@@ -291,3 +291,60 @@ body {
   .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   .text-navy { color: #111827; }
 }
+
+/* ===== Site-wide motion layer ===== */
+.rv {
+  opacity: 0;
+  transform: translateY(24px) scale(0.985);
+  transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--rv-d, 0ms);
+  will-change: opacity, transform;
+}
+.rv.rv-in {
+  opacity: 1;
+  transform: none;
+}
+.page-in {
+  animation: page-in 0.5s ease-out both;
+}
+@keyframes page-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 100;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #2a4d8f, #3d65b0, #6b8acb);
+  pointer-events: none;
+}
+.btn-primary { overflow: hidden; }
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.35) 50%, transparent 65%);
+  transform: translateX(-120%);
+  pointer-events: none;
+}
+.btn-primary:hover::after {
+  transform: translateX(120%);
+  transition: transform 0.7s ease;
+}
+.btn-primary:active, .btn-secondary:active { transform: scale(0.97); }
+.float-slow { animation: float-slow 6s ease-in-out infinite; }
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rv { opacity: 1; transform: none; transition: none; }
+  .page-in, .float-slow { animation: none; }
+  .btn-primary::after { display: none; }
+}

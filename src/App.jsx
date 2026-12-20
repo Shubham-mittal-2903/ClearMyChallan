@@ -1,5 +1,8 @@
 import React, { Suspense, lazy } from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { MotionConfig } from 'framer-motion'
+import ScrollProgress from './components/ui/ScrollProgress.jsx'
+import useAutoReveal from './hooks/useAutoReveal.js'
 import { Toaster } from 'react-hot-toast'
 
 import { AuthProvider } from './context/AuthContext.jsx'
@@ -86,42 +89,41 @@ function ThemedToaster() {
   )
 }
 
+function RoutedApp() {
+  const { pathname } = useLocation()
+  useAutoReveal(pathname)
+  return (
+    <div key={pathname} className="page-in">
+      <Routes>
+        <Route path="/" element={<PublicHome />} />
+        <Route path="/track" element={<TrackCase />} />
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
+        <Route path="/challan-resolution/:city" element={<CityPage />} />
+
+        <Route path="/admin/login" element={<AdminLogin />} />
+        <Route path="/admin" element={<ProtectedRoute><AdminDashboard /></ProtectedRoute>} />
+        <Route path="/admin/cases/:id" element={<ProtectedRoute><AdminCaseDetail /></ProtectedRoute>} />
+
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </div>
+  )
+}
+
 export default function App() {
   return (
     <ThemeProvider>
       <AuthProvider>
         <BrowserRouter>
+          <MotionConfig reducedMotion="user">
+          <ScrollProgress />
           <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>
-          <Routes>
-            <Route path="/" element={<PublicHome />} />
-            <Route path="/track" element={<TrackCase />} />
-            <Route path="/blog" element={<Blog />} />
-            <Route path="/blog/:slug" element={<BlogPost />} />
-            <Route path="/challan-resolution/:city" element={<CityPage />} />
-
-            <Route path="/admin/login" element={<AdminLogin />} />
-            <Route
-              path="/admin"
-              element={
-                <ProtectedRoute>
-                  <AdminDashboard />
-                </ProtectedRoute>
-              }
-            />
-            <Route
-              path="/admin/cases/:id"
-              element={
-                <ProtectedRoute>
-                  <AdminCaseDetail />
-                </ProtectedRoute>
-              }
-            />
-
-            <Route path="*" element={<NotFound />} />
-          </Routes>
+          <RoutedApp />
           </Suspense>
 
           <ThemedToaster />
+          </MotionConfig>
         </BrowserRouter>
       </AuthProvider>
     </ThemeProvider>
