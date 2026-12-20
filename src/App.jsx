@@ -27,6 +27,10 @@ import Legal from './components/Legal.jsx'
 import Footer from './components/Footer.jsx'
 import FloatingSupport from './components/FloatingSupport.jsx'
 import BackgroundOrbs from './components/ui/BackgroundOrbs.jsx'
+import SiteSuspended from './components/SiteSuspended.jsx'
+
+// Flip to false once payment is received to bring the live site back.
+const SITE_LIVE = false
 
 const TrackCase = lazy(() => import('./pages/TrackCase.jsx'))
 const Blog = lazy(() => import('./pages/Blog.jsx'))
@@ -116,14 +120,18 @@ export default function App() {
     <ThemeProvider>
       <AuthProvider>
         <BrowserRouter>
-          <MotionConfig reducedMotion="user">
-          <ScrollProgress />
-          <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>
-          <RoutedApp />
-          </Suspense>
+          {SITE_LIVE ? (
+            <MotionConfig reducedMotion="user">
+            <ScrollProgress />
+            <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>
+            <RoutedApp />
+            </Suspense>
 
-          <ThemedToaster />
-          </MotionConfig>
+            <ThemedToaster />
+            </MotionConfig>
+          ) : (
+            <SiteSuspended />
+          )}
         </BrowserRouter>
       </AuthProvider>
     </ThemeProvider>
