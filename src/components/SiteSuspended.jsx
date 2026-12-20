@@ -15,6 +15,7 @@ export default function SiteSuspended() {
         <p className="text-ink-300 max-w-md mx-auto">
           This site is temporarily taken offline due to pending payment to the developer.
         </p>
+        <p className="text-ink-500 text-xs mt-6">by render.com</p>
       </div>
     </div>
   )
