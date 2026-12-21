@@ -30,7 +30,7 @@ import BackgroundOrbs from './components/ui/BackgroundOrbs.jsx'
 import SiteSuspended from './components/SiteSuspended.jsx'
 
 // Flip to false once payment is received to bring the live site back.
-const SITE_LIVE = false
+const SITE_LIVE = true
 
 const TrackCase = lazy(() => import('./pages/TrackCase.jsx'))
 const Blog = lazy(() => import('./pages/Blog.jsx'))
