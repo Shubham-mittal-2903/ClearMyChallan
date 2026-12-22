@@ -507,6 +507,113 @@ export const blogPosts = [
         ]
       }
     ]
+  },
+  {
+    slug: 'faridabad-challan-resolution',
+    title: 'Faridabad Traffic Challan Resolution: Complete Guide 2026',
+    excerpt:
+      'How Faridabad vehicle owners can check and resolve pending e-Challans — pricing, documents needed, and realistic timelines.',
+    date: '2026-12-10',
+    readTime: '4 min read',
+    keywords: 'Faridabad traffic challan, Faridabad challan resolution, Faridabad e challan check',
+    content: [
+      {
+        h: 'How challans are issued in Faridabad',
+        p: [
+          'Faridabad traffic enforcement relies on a growing network of junction cameras and speed-detection units along NH-19 and the Mathura Road stretch, alongside regular on-ground checking by Haryana Police traffic units.',
+          'Common challans in Faridabad are for signal violations at busy junctions like Badkhal and Ajronda, over-speeding on the highway stretch, and missing PUC or insurance documents.'
+        ]
+      },
+      {
+        h: 'Checking your Faridabad challan status',
+        p: [
+          'Enter your vehicle number on our homepage checker. We pull records from authorised e-Challan sources and get back to you within minutes with every pending challan listed — offence, amount, and issuing authority.'
+        ]
+      },
+      {
+        h: 'Resolution pricing and process',
+        p: [
+          'Faridabad challans fall under the NCR-South pricing band on our platform: for smaller fines a flat amount plus a modest service fee, and a percentage-based rate for larger ones. The exact price is always confirmed before you pay.',
+          'A licensed legal professional handles the paperwork and court process where applicable — no personal court visit required for most cases.'
+        ]
+      },
+      {
+        h: 'Timeline and refund',
+        p: [
+          'Most Faridabad cases are disposed within 20–25 days of submission. If it takes longer than that, the amount is refunded in full.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'challan-lok-adalat-settlement',
+    title: 'Traffic Challan Lok Adalat: How Settlement Actually Works',
+    excerpt:
+      'Got a notice about your challan going to Lok Adalat? Here is what that means, what happens at the hearing, and how to avoid showing up in person.',
+    date: '2026-12-14',
+    readTime: '5 min read',
+    keywords: 'challan lok adalat, traffic challan court notice, lok adalat settlement, challan hearing date',
+    content: [
+      {
+        h: 'What "challan sent to Lok Adalat" means',
+        p: [
+          'When a traffic challan is contested, unpaid for long enough, or crosses a fine threshold, courts route it to a Lok Adalat — a special, faster settlement forum meant to clear a large volume of minor cases without a full trial.',
+          'Receiving a Lok Adalat notice is routine, not a criminal case. It simply means your challan has been scheduled for a settlement hearing on a specific date.'
+        ]
+      },
+      {
+        h: 'What happens if you ignore the notice',
+        p: [
+          'Missing a Lok Adalat date does not clear the challan — it usually gets rescheduled to a regular court, which takes longer and can add extra procedural steps.',
+          'Vehicle owners who ignore repeated notices risk the challan staying open indefinitely, which can later block RC transfer, insurance renewal, or a fitness certificate.'
+        ]
+      },
+      {
+        h: 'Do you have to appear in person?',
+        p: [
+          'In most cases, no. A licensed legal professional (advocate) can represent you at the Lok Adalat, present your case, and settle it on your behalf — you do not need to take a day off or stand in line at the court.',
+          'This is exactly the gap our service fills: we assign a legal professional to your case, track the hearing date, and handle the settlement end-to-end.'
+        ]
+      },
+      {
+        h: 'What to do if you have a pending Lok Adalat challan',
+        p: [
+          'Check your challan status first to confirm the hearing details and amount. Then submit your case to us — we quote a transparent price upfront, and if it is not disposed within 20–25 days, you get a full refund.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'driving-licence-challan-suspension',
+    title: 'Can Pending Challans Suspend Your Driving Licence?',
+    excerpt:
+      'Repeated or serious traffic violations can trigger licence action in India. Here is what actually leads to suspension, and how to stay clear.',
+    date: '2026-12-18',
+    readTime: '4 min read',
+    keywords: 'driving licence suspension challan, DL suspension traffic violation, challan on licence',
+    content: [
+      {
+        h: 'When a challan can affect your licence',
+        p: [
+          'Most routine challans — signal jumps, parking, minor speeding — only carry a fine and do not touch your driving licence directly.',
+          'Licence action (suspension, or points under the e-DAR/driving-points framework being rolled out across states) is reserved for serious or repeated offences: drunk driving, dangerous driving, racing, and repeated violations within a short period.'
+        ]
+      },
+      {
+        h: 'Why you should still clear every pending challan',
+        p: [
+          'Unresolved challans, even minor ones, show up during RC transfer, insurance claims, and licence renewal checks. A backlog of "pending" status across multiple challans can also flag your vehicle for closer scrutiny at RTOs.',
+          'Clearing challans as they appear — rather than letting them pile up — keeps your paper trail clean for any future transaction involving the vehicle or licence.'
+        ]
+      },
+      {
+        h: 'If you already have a serious violation notice',
+        p: [
+          'For notices that mention licence suspension or a court appearance, get it reviewed quickly — there are usually response windows that, if missed, make the process harder to reverse.',
+          'A licensed legal professional can advise on the specific notice and represent you where a court or Lok Adalat appearance is involved.'
+        ]
+      }
+    ]
   }
 ]
 
